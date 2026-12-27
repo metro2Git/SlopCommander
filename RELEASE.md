@@ -1,26 +1,26 @@
-# SlopCommander 0.4.0
+# SlopCommander 0.4.1
 
-## Добро пожаловать в SlopCommander!
+## Обновление 0.4.1 — ПВО турелей
 
-Вы командуете армией, которую собираете сами. Начните с «Пробуждения» в новой игре. Там вы построите базу и поведёте свой первый отряд в бой.
+Стационарные турели теперь стреляют по летящей авиации с точным упреждением и естественным зенитным разбросом вместо систематических промахов позади самолёта.
 
-## От разведчика до крейсера
+## Иконки Древа технологий и плавность
 
-В Конструкторе выберите корпус, установите двигатели и оружие. Сохраните чертёж. Когда откроете нужные технологии, сможете заказать машину на заводе или корабль на верфи.
+Исправлены белые квадраты вместо 3D-иконок в Древе технологий, ускорено переключение классов в Конструкторе за счёт порционного запекания миниатюр и устранён сбой при переходе с космоса на турели.
 
-## Куда отправиться дальше?
+## Автообновление и оповещения
 
-Выберите фишку Командира у своей звезды и укажите соседнюю систему. Захватывайте планеты, открывайте технологии и отправляйте крейсеры на помощь гарнизонам.
+В сборку добавлен Update.cmd с проверкой SHA-256, а в Главном меню теперь появляется уведомление при выходе новой версии. Сохранения и чертежи в %APPDATA%\ConstructedRTS сохраняются.
 
-## Welcome to SlopCommander!
+## Update 0.4.1 — Anti-Air Turret Lead
 
-You command an army of your own design. Choose New Game and start with Awakening to build your first base and lead your squad into battle.
+Defense turrets now lead moving aircraft with accurate 3D intercept calculations and realistic anti-air spread instead of consistently missing behind targets.
 
-## From scouts to cruisers
+## Tech Tree Icons & Smoother Constructor
 
-Pick a hull in the Constructor, fit engines and weapons, then save the blueprint. Once you research the right technology, a factory or shipyard can build your design.
+Fixed white squares replacing 3D icons in the Tech Tree, smoothed Constructor tab switching with incremental thumbnail baking, and fixed a script error when switching from space hulls to turrets.
 
-## Where to next?
+## Auto-Updater & In-Game Notice
 
-Select the Commander token beside your star, then choose a nearby system connected by a route. Capture planets, research technology and send cruisers to reinforce your garrisons.
+Added Update.cmd with SHA-256 verification and an automatic update notice in the Main Menu whenever a new release is out. Your saves and blueprints in %APPDATA%\ConstructedRTS are preserved.
 
