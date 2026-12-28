@@ -29,7 +29,7 @@ header {height:clamp(70px,10.5svh,110px); gap:24px}
 h1,h2,p {margin:0}
 h1 {font-size:20px; font-weight:500; color:#ddeafa; border-left:1px solid var(--edge); padding-left:22px}
 nav {margin-left:auto; gap:12px}
-.blitz {font-size:15px; color:#d5e8ff; margin-right:10px; font-weight:500}
+
 .windows {background:#142338; border:1px solid #4c657f; padding:0 18px}
 .windows svg {color:var(--gold)}
 main {
@@ -119,7 +119,7 @@ dialog code,#link {display:block; width:100%; margin:16px 0; overflow-wrap:anywh
   body {width:100%; display:block}
   header,footer {padding-inline:14px; gap:10px}
   header {height:60px} h1 {display:none} nav {gap:6px}
-  .blitz {font-size:13px; margin-right:4px}
+
   .brand img {width:min(35vw,160px)}
   nav button,nav .windows {min-width:35px; height:36px; padding:0}
   .windows span {display:none}
@@ -139,7 +139,7 @@ dialog code,#link {display:block; width:100%; margin:16px 0; overflow-wrap:anywh
   footer {min-height:62px; font-size:12px} #guide {flex-shrink:0}
 }
 @media(max-width:390px) {
-  .blitz {max-width:68px; line-height:1.1} .stat svg {width:14px}
+ .stat svg {width:14px}
   .stat div {gap:2px} .stat span {font-size:10px} .part {font-size:12px}
   footer {align-items:center; flex-direction:column; padding-top:14px; gap:0}
 }

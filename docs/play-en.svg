@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="86" viewBox="0 0 400 86">
-  <title>Play Star Blitz in your browser</title>
+  <title>Test your squad in a 10 vs 10 battle</title>
   <path d="M1 1H399V71L385 85H1Z" fill="#0d223b" stroke="#56c7eb" stroke-width="2"/>
   <path d="M82 18V68" stroke="#315677"/>
   <path d="M31 24 60 43 31 62Z" fill="#66e3ff"/>
   <g font-family="Segoe UI, Arial, sans-serif" font-weight="bold" text-anchor="middle">
-    <text x="238" y="40" font-size="26" fill="#f4fbff">Play in browser</text>
-    <text x="238" y="64" font-size="14" letter-spacing="1.7" fill="#70ddff">MINI-GAME   /   STAR BLITZ</text>
+    <text x="238" y="40" font-size="26" fill="#f4fbff">Test your squad</text>
+    <text x="238" y="64" font-size="14" letter-spacing="1.7" fill="#70ddff">AUTO-BATTLE   /   10 VS 10</text>
   </g>
 </svg>

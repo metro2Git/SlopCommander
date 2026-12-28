@@ -1,4 +1,4 @@
-name: Проверка 3D-ангара и мини-игры
+name: Проверка 3D-ангара, полигона и мини-игры
 on:
   push:
     branches: [main]
@@ -27,7 +27,8 @@ jobs:
           assets = ["index.html", "style.css", "sector.js", "game.js", "logo.svg",
                     "icon.svg", "stars.webp", "planets.webp", "hangar/index.html",
                     "hangar/hangar.css", "hangar/models.js", "hangar/assembly.js",
-                    "hangar/viewer.js", "hangar/hangar.js"]
+                    "hangar/viewer.js", "hangar/hangar.js", "hangar/arena.css",
+                    "hangar/trial.js", "hangar/arena.js", "hangar/field.js", "blitz.html"]
           deadline = monotonic() + 225
           while True:
               try:

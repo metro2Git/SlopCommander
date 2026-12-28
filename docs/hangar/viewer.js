@@ -67,6 +67,7 @@ function createViewer(canvas) {
     in vec3 P,N,C;
     uniform vec3 eye;
     uniform bool preview;
+    uniform bool hostile;
     out vec4 pixel;
     void main(){
       vec3 n=normalize(N);
@@ -85,6 +86,10 @@ function createViewer(canvas) {
       metal+=vec3(.24,.57,.84)*edge*fres;
       metal=min(metal,vec3(.84))+.16*(1.-exp(-max(metal-.84,vec3(0.))*5.));
       if(C.g>.80 && C.b>.6 && C.r<.68)metal+=C*.35;
+      if(hostile){
+        float trim=smoothstep(.05,.22,C.b-C.r);
+        metal=mix(metal.bgr*vec3(1.,.88,.81),vec3(1.,.24,.10)*metal.b,trim);
+      }
       pixel=vec4(metal,1.);
     }
   `);
@@ -217,7 +222,7 @@ function createViewer(canvas) {
     drawPieces(depth,objects);
     gl.bindFramebuffer(gl.FRAMEBUFFER,null);
   }
-  function render(list,center,distance,yaw,elevation,thumb) {
+  function render(list,center,distance,yaw,elevation,thumb,hostile=false) {
     const w=canvas.width,h=canvas.height;
     gl.viewport(0,0,w,h);
     gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
@@ -243,6 +248,7 @@ function createViewer(canvas) {
     gl.enable(gl.CULL_FACE);
     bind(model);
     gl.uniform1i(model.u.preview,thumb?1:0);
+    gl.uniform1i(model.u.hostile,hostile?1:0);
     drawPieces(model,list);
   }
   function thumbnail(key) {
@@ -304,5 +310,16 @@ function createViewer(canvas) {
     if (delta){e.preventDefault();orbit(...delta);}
   };
   new ResizeObserver(queue).observe(canvas);
-  return {thumbnail,home,orbit,magnify,show(kit,slide){set(kit,slide);queue();}};
+  // На полигоне весь отряд использует один снимок своей реальной сборки.
+  // Захватываем его с карты цвета до следующего кадра WebGL.
+  function squadSprite(unit,hostile) {
+    set(kitOf(unit),slides[unit.z]);
+    canvas.width=240;canvas.height=240;
+    render(objects,[0,.65,0],11.5,Math.PI/2,1.05,true,hostile);
+    const sprite=document.createElement("canvas");
+    sprite.width=sprite.height=240;
+    sprite.getContext("2d").drawImage(canvas,0,0);
+    return sprite;
+  }
+  return {thumbnail,squadSprite,home,orbit,magnify,show(kit,slide){set(kit,slide);queue();}};
 }

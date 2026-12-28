@@ -1,7 +1,7 @@
 "use strict";
 const strings = {
   ru:{
-    title:"3D-ангар", blitz:"Звёздный блиц", windows:"Игра для Windows", category:"Средняя техника",
+    title:"3D-ангар", trial:"Полигон", fight:"В бой 10 на 10", windows:"Игра для Windows", category:"Средняя техника",
     config:"Комплектация", h:"Корпус", d:"Ходовая", g:"Орудие", scope:"Оптика",
     body0:"Классика", body1:"Клин", tracks_unit:"Гусеницы",hover_pod:"Ховер",
     tank_cannon:"Пушка", arm_machinegun:"Пулемёт", arm_rocket_launcher:"РСЗО",
@@ -19,7 +19,7 @@ const strings = {
     error:"Для 3D-модели нужен WebGL 2. Вы всё равно можете собрать и скачать чертёж."
   },
   en:{
-    title:"3D Hangar", blitz:"Star Blitz", windows:"Game for Windows", category:"Medium ground unit",
+    title:"3D Hangar", trial:"Proving grounds", fight:"Battle 10 vs 10", windows:"Game for Windows", category:"Medium ground unit",
     config:"Loadout", h:"Hull", d:"Drive", g:"Weapon", scope:"Optics",
     body0:"Classic",body1:"Wedge",tracks_unit:"Tracks",hover_pod:"Hover",
     tank_cannon:"Cannon",arm_machinegun:"Machine gun",arm_rocket_launcher:"Rockets",
@@ -131,7 +131,6 @@ function localize() {
   }
   if(!storage)$('[data-t="demo"]').textContent=t.localOff;
   $("#lang").textContent=lang==="ru"?"EN":"RU";
-  $(".blitz").href="../index.html?lang="+lang;
   update(false);
 }
 $("#lang").onclick=()=>{lang=lang==="ru"?"en":"ru"; localize();};

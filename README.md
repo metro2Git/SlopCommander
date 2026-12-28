@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download.svg" width="32%" alt="Скачать SlopCommander для Windows x64"></a>
   <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=ru"><img src="docs/hangar.svg" width="32%" alt="Открыть 3D-ангар и собрать свою машину"></a>
-  <a href="https://metro2git.github.io/SlopCommander/?lang=ru"><img src="docs/play.svg" width="32%" alt="Играть в мини-игру «Звёздный блиц» в браузере"></a>
+  <a href="https://metro2git.github.io/SlopCommander/?lang=ru&amp;mode=trial"><img src="docs/play.svg" width="32%" alt="Испытать свой отряд на полигоне 10 на 10"></a>
 </p>
 
 <p align="center">
@@ -50,11 +50,11 @@
 - **Высадка.** Разведайте позиции противника на поверхности, наладьте добычу металла и прикройте строителей с воздуха.
 - **Рубеж Ориона.** Исследуйте технологии и перебрасывайте флот между системами. В космосе корабли противника видны сразу, так что перехват можно спланировать ещё до высадки.
 
-### [Звёздный блиц](https://metro2git.github.io/SlopCommander/?lang=ru) · мини-игра в браузере
+### [Полигон 10 на 10](https://metro2git.github.io/SlopCommander/?lang=ru&mode=trial) · испытайте свой чертёж
 
-Три сектора против Синдиката. Нажмите на голубую планету, затем на соседнюю по линии. Отправьте больше кораблей, чем у защитников. Бой начинается с первого приказа. Можно играть мышью или касаниями и улучшать своё время на этом устройстве.
+В ангаре нажмите **В бой 10 на 10**. Выберите эталонный отряд и начните автобой. Сможете победить «Бастион» без оптики? Сравните урон и потери, вернитесь в ангар, замените одну деталь и повторите испытание. Полигон использует характеристики игры и упрощённые правила боя. Браузер запоминает самую дешёвую победу над каждым из трёх отрядов.
 
-**Без интернета.** [Скачайте ангар, мини-игру и галерею](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (около 6 МБ), распакуйте архив и откройте `docs/hangar/index.html` для сборки техники или `docs/index.html` для «Звёздного блица».
+**Без интернета.** [Скачайте ангар, полигон и галерею](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (около 6 МБ), распакуйте архив и откройте `docs/index.html`. Предыдущая мини-игра [«Звёздный блиц»](https://metro2git.github.io/SlopCommander/blitz.html?lang=ru) доступна в `docs/blitz.html`.
 
 ## Запуск
 
@@ -84,7 +84,7 @@
 <p align="center">
   <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download-en.svg" width="32%" alt="Download SlopCommander for Windows x64"></a>
   <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=en"><img src="docs/hangar-en.svg" width="32%" alt="Build a unit in the 3D Hangar"></a>
-  <a href="https://metro2git.github.io/SlopCommander/?lang=en"><img src="docs/play-en.svg" width="32%" alt="Play Star Blitz in your browser"></a>
+  <a href="https://metro2git.github.io/SlopCommander/?lang=en&amp;mode=trial"><img src="docs/play-en.svg" width="32%" alt="Test your squad in a 10 vs 10 battle"></a>
 </p>
 
 <p align="center">
@@ -123,11 +123,11 @@ The demo includes two hulls, two drive systems, three weapons, optional optics a
 - **Planetfall.** Scout enemy positions on a spherical world, set up metal extraction and give your builders air cover.
 - **Orion Frontier.** Research new technology and move your fleet between star systems. Enemy ships are visible as soon as you enter a system, so you can plan an intercept before landing.
 
-### [Star Blitz](https://metro2git.github.io/SlopCommander/?lang=en) · Play in your browser
+### [Proving grounds](https://metro2git.github.io/SlopCommander/?lang=en&mode=trial) · Test your design in a 10 vs 10 battle
 
-Take on the Syndicate across three sectors. Click or tap a blue planet, then choose a neighboring world connected by a line. Send more ships than the defenders have to capture it. Your first order starts the clock. Try to beat your best time on this device.
+Choose **Battle 10 vs 10** in the hangar. Pick a benchmark squad and start the auto-battle. Can you beat Bastion without optics? Compare damage and losses, swap a part and try again. The simulation uses in-game stats with simplified combat rules. Your browser keeps track of the lowest metal cost for a win against each of the three squads.
 
-**Play offline.** [Download the hangar, mini-game and gallery](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (about 6 MB). Extract the ZIP and open `docs/hangar/index.html` to build a unit or `docs/index.html` to play Star Blitz.
+**Play offline.** [Download the hangar, proving grounds and gallery](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (about 6 MB). Extract the ZIP and open `docs/index.html`. Our earlier mini-game [Star Blitz](https://metro2git.github.io/SlopCommander/blitz.html?lang=en) is still available in `docs/blitz.html`.
 
 ## Getting started
 
