@@ -1,0 +1,146 @@
+:root {
+  color-scheme:dark;
+  --cyan:#5cdeff; --red:#ff7969; --gold:#ffcb7c; --ink:#edf6ff;
+  --edge:#344760; --muted:#a1bad2;
+  font:16px "Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:#030918;
+}
+* {box-sizing:border-box}
+body {
+  margin:auto; width:min(94%,1240px); min-height:100svh;
+  display:flex; flex-direction:column; padding:0 0 max(8px,env(safe-area-inset-bottom));
+}
+body::before {content:""; position:fixed; inset:0; z-index:-1; background:linear-gradient(#020717b0,#020b1b70,#020717e8),url(stars.webp) center / cover}
+header,nav,.hud,.actions,.bar,.amount,footer,.score>div,.score span,dialog div {display:flex; align-items:center}
+header {height:clamp(70px,11svh,108px); gap:23px}
+.brand img {display:block; width:clamp(150px,16vw,220px)}
+h1,h2 {margin:0; line-height:1.12}
+h1 {font-size:clamp(16px,1.5vw,21px); font-weight:500; color:#d1e0ef; padding-left:24px; border-left:1px solid var(--edge)}
+nav,.actions {gap:9px; margin-left:auto}
+a,button {color:inherit; text-decoration:none; touch-action:manipulation; -webkit-tap-highlight-color:transparent}
+button,.download {
+  padding:0; display:inline-flex; justify-content:center; align-items:center; cursor:pointer;
+  height:40px; min-width:40px; font:600 14px "Segoe UI",Arial,sans-serif; border-radius:6px;
+  background:#0d1a2dbb; border:1px solid var(--edge); color:#dceaf7;
+}
+button:focus-visible,a:focus-visible {outline:2px solid var(--gold); outline-offset:3px}
+svg {width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round; stroke-linecap:round; flex:none}
+#help {font-size:19px}
+.download {gap:10px; background:#ffcc80; color:#161e2c; border:0; padding:0 17px; margin-left:9px; font-weight:700}
+.download svg {width:18px; stroke-width:2.3}
+main {
+  border:1px solid var(--edge); background:#071224;
+  border-radius:12px; overflow:hidden; box-shadow:0 18px 70px #0007; flex:1;
+  display:flex; flex-direction:column; min-height:435px; max-height:860px; margin:auto 0;
+}
+.hud,.bar {padding:0 clamp(16px,2.4vw,34px); background:linear-gradient(105deg,#10233a,#091528 60%); gap:14px}
+.hud {display:grid; grid-template-columns:1fr min(35%,340px) 1fr; min-height:clamp(80px,11svh,100px); border-bottom:1px solid var(--edge)}
+small {letter-spacing:.19em; color:var(--gold); font:bold 12px Consolas,monospace; text-transform:uppercase}
+h2 {font-size:clamp(19px,2vw,28px); font-weight:600; margin-top:4px}
+.score>div,footer {justify-content:space-between}
+.score span {font-weight:600; gap:8px; font-size:14px}
+.score b {font:700 20px Consolas,monospace; color:white}
+.blue {color:var(--cyan)} .red {color:var(--red)}
+.line {margin-top:10px; background:var(--red); overflow:hidden; transform:skewX(-24deg)}
+.line i {background:var(--cyan); width:50%; height:4px; border-right:4px solid #061127; transition:width .25s}
+time {font:19px Consolas,monospace; margin-right:10px; color:#d2e6ff}
+#map {position:relative; flex:1; isolation:isolate; user-select:none; -webkit-user-select:none; touch-action:none;
+  background:radial-gradient(ellipse closest-side, #040a2311, #01081670 130%),url(stars.webp) center / cover}
+#map::before {content:""; position:absolute; inset:0; pointer-events:none; background-image:linear-gradient(#85bfff0b 1px,transparent 1px),linear-gradient(90deg,#85bfff0b 1px,transparent 1px); background-size:64px 64px; background-position:50%}
+canvas,#worlds {position:absolute; inset:0; width:100%; height:100%}
+.world {
+  --tone:#9caec6; position:absolute; left:var(--x); top:var(--y);
+  transform:translate(-50%,-50%); padding:0; border:0; border-radius:50%; touch-action:none;
+  background:none; min-width:44px; min-height:44px; height:var(--size); width:var(--size);
+}
+.world.own {--tone:var(--cyan)}
+.world.foe {--tone:var(--red)}
+.world::before,.world::after {content:""; position:absolute; border-radius:50%; pointer-events:none}
+.world::before {
+  inset:6%; border:2px solid var(--tone); background:#0006;
+  box-shadow:0 0 18px -4px var(--tone),inset 0 0 12px -3px var(--tone);
+}
+.world::after {inset:0; border:1px solid var(--tone); opacity:.32}
+.world.active::after,.world.target::after {border:2px dashed var(--gold); opacity:1; animation:turn 28s linear infinite}
+.world.target::after {opacity:.85; border-width:1px; border-style:solid; border-color:#f9d398; animation:none}
+.world.active::before {box-shadow:0 0 32px -1px var(--cyan), inset 0 0 16px var(--cyan)}
+.world span {display:block; position:absolute; inset:10%; background:url(planets.webp) var(--tex) 50% / 900% 100%; filter:brightness(1.18); pointer-events:none}
+.world b {
+  position:absolute; top:78%; left:50%; transform:translateX(-50%); text-align:center;
+  display:flex; align-items:center; justify-content:center; gap:4px; min-width:40px;
+  font:700 clamp(15px,1.45vw,20px)/1 Consolas,monospace; color:white;
+  padding:4px 9px; border:1px solid var(--tone); border-radius:5px; background:#061123; box-shadow:0 2px 8px #0009;
+  pointer-events:none;
+}
+.world b svg {width:15px; height:15px; color:var(--tone)}
+.world em {position:absolute; top:calc(78% + clamp(30px,2.8vw,36px)); font:600 12px "Segoe UI",sans-serif; letter-spacing:.09em; text-transform:uppercase; color:#d4e4f8; text-shadow:0 1px 4px black,0 1px 8px black; pointer-events:none}
+.world.own em,.world.foe em {color:var(--tone)}
+@keyframes turn {to {transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce) {.world.active::after {animation:none} .line i {transition:none}}
+.bar {min-height:74px; padding-block:10px; border-top:1px solid var(--edge)}
+.bar>svg {color:var(--gold); width:24px; height:24px}
+#hint {font-size:clamp(14px,1.28vw,17px); line-height:1.35; text-wrap:pretty}
+.amount {margin-left:auto; font-size:14px; color:var(--muted); gap:5px}
+.amount span {margin-right:9px}
+.amount button {min-width:62px}
+.amount [aria-pressed=true] {background:#103554; color:var(--cyan); border-color:#48bbec}
+footer {height:clamp(42px,7svh,70px); color:var(--muted); font-size:13px}
+footer a {padding:10px 0; color:#cfdef5}
+dialog {
+  background:linear-gradient(125deg,#122a43,#071020); border:1px solid #476380; border-radius:14px;
+  color:inherit; max-width:min(92%,470px); padding:clamp(20px,4vw,36px); box-shadow:0 16px 70px #0008;
+}
+dialog::backdrop {background:#010612b5; backdrop-filter:blur(5px)}
+dialog h2 {margin-top:10px; font-size:28px}
+dialog p {white-space:pre-line; line-height:1.48; color:#cddded; margin:18px 0 24px}
+dialog div {gap:10px; flex-wrap:wrap}
+dialog button {padding:0 16px; flex:1; white-space:nowrap}
+#primary {background:var(--gold); color:#041026; border:0}
+dialog .download {margin:16px 0 0; padding:0; background:none; color:var(--cyan)}
+[hidden] {display:none!important}
+@media (hover:hover) {
+  button:not(.world):hover,a:hover {filter:brightness(1.17); border-color:#a2cce9}
+  .world:hover::before {border-color:white}
+}
+@media (max-width:870px) {
+  body {width:97%} h1,.amount span {display:none}
+  .hud {grid-template-columns:1fr 30% 1fr}
+  .score span {gap:4px; font-size:12px}
+  .world em {font-size:10px}
+}
+@media (max-width:700px) {
+  body {width:100%}
+  header,footer {padding:0 12px}
+  header {height:64px; gap:6px}
+  .brand img {width:min(38vw,165px)}
+  nav,.actions {gap:5px}
+  nav .download {width:38px; margin:0; padding:0} nav .download span {display:none}
+  nav button,nav .download,.actions button {height:37px; min-width:37px}
+  main {border-radius:0; border-inline:0; min-height:475px; max-height:none}
+  .hud {padding:10px 14px; grid-template-columns:1fr auto; gap:8px}
+  .score {grid-row:2; grid-column:1 / -1; display:flex; gap:8px; position:relative}
+  .score>div:first-child {width:100%} .score b {font-size:16px}
+  .line {position:absolute; width:36%; left:32%; margin:0}
+  h2 {font-size:17px; margin:0} small {font-size:10px}
+  time {font-size:16px; margin-right:4px}
+  .world em,.bar>svg,footer span {display:none}
+  .world b {min-width:31px; padding:3px 5px; gap:2px; font-size:14px}
+  .world b svg {width:11px; height:11px}
+  .bar {gap:10px; padding:8px 12px; min-height:72px}
+  #hint {font-size:13px}
+  .amount button {min-width:44px}
+  footer {justify-content:center; height:35px}
+}
+@media (max-height:660px) and (min-width:701px) {
+  header {height:56px} .hud {min-height:64px} .bar {min-height:56px; padding-block:6px}
+  footer,.world em {display:none}
+}
+@media (orientation:landscape) and (max-height:520px) {
+  body {padding:0} header {height:42px} .brand img {width:126px}
+  header button,nav .download,.actions button,.amount button {height:32px; min-width:34px}
+  main {min-height:270px; border-radius:0} .hud {display:flex; justify-content:space-between; padding:4px 10px; min-height:40px}
+  .level h2, footer, .score span span, .amount span, .line {display:none}
+  .actions {margin:0} .score {width:110px}
+  .bar {min-height:40px; padding:3px 10px} #hint {font-size:12px}
+  .world b {padding:2px 4px; font-size:13px; min-width:26px} .world b svg {width:12px; height:12px}
+}

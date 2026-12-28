@@ -1,17 +1,70 @@
-# SlopCommander
+<p align="center">
+  <img src="docs/banner.webp" width="100%" alt="SlopCommander — галактическая стратегия в реальном времени">
+</p>
 
-Стратегия в реальном времени. Соберите собственную технику, высадитесь на планету и поведите флот к соседним звёздам.
+<p align="center">
+  <strong>Соберите армию по своим чертежам и ведите её от первой высадки до соседних звёзд.</strong>
+</p>
 
-## Как играть
+<p align="center">
+  <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download.svg" width="46%" alt="Скачать SlopCommander для Windows x64"></a>
+  &nbsp;
+  <a href="https://metro2git.github.io/SlopCommander/?lang=ru"><img src="docs/play.svg" width="46%" alt="Играть в мини-игру «Звёздный блиц» в браузере"></a>
+</p>
 
-1. Скачайте ZIP для Windows x64 из [раздела Releases](https://github.com/metro2Git/SlopCommander/releases/latest).
-2. Распакуйте весь архив в отдельную папку и откройте `Launch.cmd`. Устанавливать Godot не нужно.
-3. В меню **Settings → Language** выберите русский язык. В разделе **Новая игра** начните с «Пробуждения».
+<p align="center">
+  <a href="#english">English</a> &nbsp; · &nbsp;
+  <a href="RELEASE.md">Что нового</a> &nbsp; · &nbsp;
+  <a href="#запуск">Как запустить</a> &nbsp; · &nbsp;
+  <a href="https://github.com/metro2Git/SlopCommander/issues">Отзывы и ошибки</a>
+</p>
 
-Через **Об игре** можно снова открыть знакомство с игрой. Для обновления до новой версии запустите `Update.cmd` в папке с игрой (или скачайте свежий архив из Releases). Настройки, чертежи и сохранения находятся в `%APPDATA%\ConstructedRTS`.
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/dock.jpg"><img src="docs/dock.gif" width="32%" alt="Крейсер на орбитальной верфи"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/drop.jpg"><img src="docs/drop.gif" width="32%" alt="Спуск с орбиты и высадка Командира на Лире"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/strike.jpg"><img src="docs/strike.gif" width="32%" alt="Авианалёт на наземную колонну"></picture>
+</p>
+
+## От чертежа до захвата системы
+
+**SlopCommander** — одиночная стратегия в реальном времени, где вы проектируете технику для своих заводов. Враг укрепил побережье? Соберите корабль с дальнобойными орудиями или отправьте в обход отряд амфибий.
+
+<p align="center">
+  <a href="docs/design.jpg"><img src="docs/design.jpg" width="49%" alt="Конструктор тяжёлого крейсера Vega"></a>
+  <a href="docs/galaxy.jpg"><img src="docs/galaxy.jpg" width="49%" alt="Звёздные маршруты кампании «Рубеж Ориона»"></a>
+</p>
+
+- **Конструктор.** Выберите корпус, расставьте модули и проверьте, куда достают орудия. Чертежи сохраняются между кампаниями.
+- **Высадка.** Разведайте позиции противника на поверхности, наладьте добычу металла и прикройте строителей с воздуха.
+- **Рубеж Ориона.** Исследуйте технологии и перебрасывайте флот между системами. В космосе корабли противника видны сразу, так что перехват можно спланировать ещё до высадки.
+
+### [Звёздный блиц](https://metro2git.github.io/SlopCommander/?lang=ru) · мини-игра в браузере
+
+Три сектора против Синдиката. Нажмите на голубую планету, затем на соседнюю по линии. Отправьте больше кораблей, чем у защитников. Бой начинается с первого приказа. Можно играть мышью или касаниями и улучшать своё время на этом устройстве.
+
+## Запуск
+
+1. На [странице последнего выпуска](https://github.com/metro2Git/SlopCommander/releases/latest) скачайте архив **SlopCommander-…-Windows-x64.zip** из раздела **Assets**.
+2. Распакуйте архив целиком в отдельную папку и запустите **`Launch.cmd`**. Устанавливать Godot не нужно.
+3. В **Settings → Language** выберите русский язык. Начните с **Новая игра → Пробуждение**. Чтобы сразу собрать технику со всеми доступными деталями, откройте **Конструктор** из главного меню.
+
+<details>
+<summary>Обновление, сохранения и проверка загрузки</summary>
+
+Запустите `Update.cmd` из папки с игрой или скачайте свежий ZIP. Настройки, чертежи и сохранения находятся в `%APPDATA%\ConstructedRTS`. Для сверки загруженного архива используйте `SHA256SUMS.txt` из того же выпуска.
+
+</details>
 
 ## English
 
-Download the Windows x64 ZIP from [Releases](https://github.com/metro2Git/SlopCommander/releases/latest), extract the entire archive and run `Launch.cmd`. Run `Update.cmd` to update to the latest release automatically. Start with **New Game → Awakening** to build your first squad. Change languages in **Settings**.
+**SlopCommander** is a single-player real-time strategy game. Design your own units, fight on spherical worlds and lead your fleet across the Orion Frontier.
+
+[Download for Windows x64](https://github.com/metro2Git/SlopCommander/releases/latest) · [Play Star Blitz in your browser](https://metro2git.github.io/SlopCommander/?lang=en) · [Release notes](RELEASE.md)
+
+Extract the entire Windows ZIP and run `Launch.cmd`. Start with **New Game → Awakening** or open the **Constructor** to try every part. Run `Update.cmd` to update. Change the language in **Settings**.
+
+In **Star Blitz**, select a blue planet and then a connected world. Outnumber its defenders to take it. Defeat the Syndicate across three sectors. The timer starts with your first order.
+
+---
 
 [MIT](LICENSE) · [Условия и исключения](NOTICES.md) · [Авторы и музыка](CREDITS.md)
