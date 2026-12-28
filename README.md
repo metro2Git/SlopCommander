@@ -1,5 +1,6 @@
+<a name="russian"></a>
+
 <p align="center">
-  <a name="russian"></a>
   <img src="docs/banner.webp" width="100%" alt="SlopCommander — галактическая стратегия в реальном времени">
 </p>
 
