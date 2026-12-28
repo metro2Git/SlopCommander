@@ -1,0 +1,148 @@
+:root {
+  color-scheme:dark;
+  --edge:#304459; --dim:#aec3d8; --cyan:#66deff; --gold:#ffcb7b;
+  background:#050b16; color:#eef7ff; font:16px "Segoe UI",Arial,sans-serif;
+}
+* {box-sizing:border-box}
+body {
+  min-height:100svh; width:min(94%,1380px); margin:auto;
+  display:flex; flex-direction:column; justify-content:center;
+}
+body::before {
+  content:""; position:fixed; inset:0; z-index:-1;
+  background:linear-gradient(#030c19bb,#020815cc),url(../stars.webp) center / cover;
+}
+[hidden]{display:none!important}
+.icons{position:absolute}
+svg {width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; flex:none}
+a,button,input {font:inherit; color:inherit; -webkit-tap-highlight-color:transparent}
+a,button {text-decoration:none; cursor:pointer; touch-action:manipulation}
+button,.windows {
+  display:inline-flex; align-items:center; justify-content:center; gap:9px; font-weight:600;
+  font-size:14px; background:#102237; border:1px solid var(--edge); border-radius:6px;
+  padding:0; height:40px; min-width:40px;
+}
+:focus-visible {outline:2px solid var(--gold); outline-offset:3px}
+header,nav,.title,.tuning,.actions,footer,.stamp label {display:flex; align-items:center}
+header {height:clamp(70px,10.5svh,110px); gap:24px}
+.brand img {display:block; width:clamp(158px,16vw,214px)}
+h1,h2,p {margin:0}
+h1 {font-size:20px; font-weight:500; color:#ddeafa; border-left:1px solid var(--edge); padding-left:22px}
+nav {margin-left:auto; gap:12px}
+.blitz {font-size:15px; color:#d5e8ff; margin-right:10px; font-weight:500}
+.windows {background:#142338; border:1px solid #4c657f; padding:0 18px}
+.windows svg {color:var(--gold)}
+main {
+  flex:1; max-height:890px; display:grid; grid-template-columns:minmax(0,1fr) clamp(330px,30%,394px);
+  border-radius:13px; border:1px solid var(--edge); overflow:hidden; box-shadow:0 22px 66px #0006;
+}
+.bay {display:flex; flex-direction:column; background:#0c1929; min-width:0}
+.viewport {flex:1; position:relative; isolation:isolate; overflow:hidden; min-height:420px}
+.viewport::after {content:""; position:absolute; inset:0; box-shadow:inset 0 0 86px #02081170; pointer-events:none; z-index:-1}
+canvas {width:100%; height:100%; position:absolute; inset:0; touch-action:none; z-index:-2; cursor:grab}
+canvas:active {cursor:grabbing}
+canvas:focus-visible {outline-offset:-3px}
+.stamp {position:absolute; left:4%; top:5%; text-shadow:0 2px 8px #0008; pointer-events:none}
+small {font:700 12px Consolas,monospace; color:var(--gold); text-transform:uppercase; letter-spacing:.16em}
+.stamp label {width:max-content; gap:9px; pointer-events:auto; margin-top:4px; cursor:text; color:var(--dim)}
+.stamp svg {width:17px; height:17px}
+#name {padding:0 0 3px; border:0; border-bottom:1px solid transparent; outline:none; font-size:clamp(24px,2.3vw,36px); font-weight:650; background:none; text-overflow:ellipsis; color:white; max-width:min(38vw,380px); min-width:3ch; line-height:1.17}
+#name:focus {border-color:var(--cyan); background:#05112280}
+.tools {position:absolute; right:3%; top:5%; display:grid; gap:6px}
+.tools button {background:#081320a6; border-color:#58708e80; font:500 22px "Segoe UI",sans-serif}
+.tools button[aria-pressed=true] {color:var(--cyan); border-color:currentColor}
+.caption {position:absolute; bottom:3%; left:0; right:0; text-align:center; font-size:13px; font-weight:500; color:#d6e9fb; text-shadow:0 1px 6px #000; pointer-events:none}
+#error {padding:24px; max-width:420px; margin:150px auto; color:var(--gold)}
+#stats {display:flex; align-items:center; padding:clamp(16px,2.6vh,28px) 0; background:linear-gradient(90deg,#102338,#0a1727); border-top:1px solid var(--edge)}
+.stat {flex:1; text-align:center; border-left:1px solid var(--edge)}
+.stat:first-child {border:0}
+.stat div {display:flex; justify-content:center; align-items:center; gap:7px; color:var(--cyan)}
+.stat b {font:600 clamp(19px,1.85vw,28px) Consolas,monospace; letter-spacing:-.04em; color:white}
+.stat span {display:block; font-size:13px; color:var(--dim); margin-top:3px}
+.stat:last-child svg {color:var(--gold)}
+aside {background:linear-gradient(135deg,#112338,#091525 55%); padding:clamp(16px,2.4vh,26px) clamp(16px,1.7vw,26px); display:flex; flex-direction:column; border-left:1px solid var(--edge); gap:clamp(12px,1.7vh,20px)}
+.title {gap:10px}
+.title>svg {color:var(--gold); width:23px; height:23px}
+h2 {font-size:21px; font-weight:620}
+#random {margin-left:auto; min-width:34px; height:34px; color:#c1d6e8}
+#parts {display:flex; flex-direction:column; flex:1; gap:clamp(10px,1.55vh,17px)}
+.group {flex:1; display:flex; flex-direction:column; gap:7px}
+.group strong,.budget span,.tuning label {color:#c1d1e1; font-size:14px; font-weight:500}
+.options {display:flex; gap:8px; flex:1}
+.part {flex:1; min-width:0; gap:3px; position:relative; flex-direction:column; height:auto; min-height:clamp(69px,9.4svh,100px); padding:4px; font-size:13px; font-weight:500; color:#d7e5f2; background:radial-gradient(ellipse at top,#213950,#0c192b)}
+.part img {display:block; width:100%; max-width:140px; height:clamp(40px,5.6svh,66px); object-fit:contain; pointer-events:none; filter:drop-shadow(0 5px 4px #0006)}
+.part[aria-pressed=true] {border-color:var(--cyan); color:#ecfbff; background:radial-gradient(ellipse at top,#245479,#0d293e); box-shadow:inset 0 0 0 1px #54cded42}
+.part[aria-pressed=true]::after {content:""; position:absolute; top:5px; right:5px; width:7px; height:7px; border-radius:10px; background:var(--cyan); box-shadow:0 0 7px #46ceff9e}
+#scope {width:100%; height:50px; padding:0 13px; background:#0b1929; font-size:14px}
+#scope img {width:60px; height:40px; object-fit:contain}
+#scope span {color:var(--cyan); font:13px Consolas,monospace}
+#scope i {width:32px; height:18px; border-radius:20px; background:#34465b; margin-left:auto; padding:3px}
+#scope i::before {display:block; content:""; width:12px; height:12px; background:#dae6fa; border-radius:50%; transition:transform .15s}
+#scope[aria-pressed=true] i {background:var(--cyan)}
+#scope[aria-pressed=true] i::before {transform:translateX(14px); background:#071526}
+.tuning {gap:10px; flex-wrap:wrap}
+#slide {cursor:pointer; flex:1; min-width:56px; max-width:100%; width:80px; accent-color:var(--cyan); margin:0}
+output {font:13px Consolas,monospace; color:var(--cyan); text-align:right; min-width:54px}
+.budget {border-top:1px solid var(--edge); padding-top:12px; display:grid; grid-template-columns:1fr auto; gap:6px}
+.budget b {font:600 14px Consolas,monospace}
+meter {grid-column:1/-1; width:100%; height:6px; border:0; background:#30435a; border-radius:6px; appearance:none; overflow:hidden}
+meter::-webkit-meter-bar {border:0; background:#30435a}
+meter::-webkit-meter-optimum-value {background:var(--cyan)}
+meter::-moz-meter-bar {background:var(--cyan)}
+.actions {gap:9px}
+#export,#get {flex:1; font-size:15px; color:#132339; background:var(--gold); font-weight:700; border:0; height:46px}
+#copy {height:46px; min-width:46px}
+footer {font-size:13px; color:#a5bdd6; min-height:clamp(46px,7vh,76px); justify-content:space-between; gap:12px}
+#guide {background:none; border:0; font:inherit; color:var(--cyan)}
+dialog {padding:32px; width:min(92%,490px); border:1px solid #486783; border-radius:12px; color:#f4faff; background:linear-gradient(125deg,#142d46,#081526)}
+dialog::backdrop {background:#010511b0; backdrop-filter:blur(5px)}
+dialog h2 {margin:10px 0 20px}
+dialog p {font-size:15px; line-height:1.55; color:#d2e4f8}
+dialog code,#link {display:block; width:100%; margin:16px 0; overflow-wrap:anywhere; user-select:all; color:var(--cyan); background:#06111f; border:1px solid var(--edge); padding:10px; border-radius:6px}
+#dismiss {position:absolute; right:16px; top:16px; height:32px; min-width:32px}
+#get {width:100%; margin-top:18px}
+#notice:not(:empty) {position:fixed; left:50%; bottom:8vh; transform:translateX(-50%); background:#103348; padding:12px 20px; border:1px solid var(--cyan); border-radius:6px; color:white; z-index:2}
+@media(hover:hover) {
+  button:hover,a:hover {filter:brightness(1.18); border-color:#6796bc}
+  .part:hover {border-color:#85cde3}
+}
+@media(max-height:760px) and (min-width:801px) {
+  header {height:60px} footer {min-height:40px}
+  aside {padding-block:12px; gap:10px} #parts {gap:9px} .group{gap:4px}
+  .part {min-height:64px} .part img {height:38px} #scope {height:42px} .budget {padding-top:9px}
+}
+@media(max-width:1000px) {
+  h1 {font-size:17px} .stat span {font-size:12px} .stat svg {width:16px}
+  .caption {font-size:12px} .tools button {height:34px; min-width:34px}
+}
+@media(max-width:800px) {
+  body {width:100%; display:block}
+  header,footer {padding-inline:14px; gap:10px}
+  header {height:60px} h1 {display:none} nav {gap:6px}
+  .blitz {font-size:13px; margin-right:4px}
+  .brand img {width:min(35vw,160px)}
+  nav button,nav .windows {min-width:35px; height:36px; padding:0}
+  .windows span {display:none}
+  main {display:block; overflow:visible; max-height:none; border:0; border-radius:0}
+  .bay {position:sticky; top:0; z-index:1; box-shadow:0 6px 16px #010b17aa}
+  .viewport {flex:auto; height:clamp(224px,36svh,397px); min-height:0}
+  .stamp {top:12px; left:16px} small {font-size:10px}
+  #name {font-size:22px; max-width:55vw} .stamp label {margin-top:1px}
+  .tools {gap:4px; top:12px}
+  .tools button {min-width:32px; height:32px; font-size:18px}
+  .tools svg {width:17px}
+  .caption {font-size:11px; bottom:7px}
+  #stats {padding:10px 0} .stat b {font-size:16px} .stat div {gap:3px} .stat span {font-size:11px}
+  aside {border:0; padding:15px 16px; gap:14px}
+  #parts {gap:13px} .part {min-height:72px} .part img {height:44px}
+  .title h2 {font-size:19px}
+  footer {min-height:62px; font-size:12px} #guide {flex-shrink:0}
+}
+@media(max-width:390px) {
+  .blitz {max-width:68px; line-height:1.1} .stat svg {width:14px}
+  .stat div {gap:2px} .stat span {font-size:10px} .part {font-size:12px}
+  footer {align-items:center; flex-direction:column; padding-top:14px; gap:0}
+}
+@media(max-height:500px) and (max-width:800px) {
+  .bay {position:relative} .viewport {height:74svh}
+}

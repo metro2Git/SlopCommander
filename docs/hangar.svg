@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="86" viewBox="0 0 400 86">
+  <title>Собрать юнита в 3D-ангаре</title>
+  <path d="M1 1H399V71L385 85H1Z" fill="#102b40" stroke="#56c7eb" stroke-width="2"/>
+  <path d="M82 18V68" stroke="#315677"/>
+  <path d="m42 22 18 10v21L42 64 24 53V32zM24 32l18 11 18-11M42 43v21M33 27l18 11v9" fill="none" stroke="#66e3ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="238" y="40" font-size="26" fill="#f4fbff">Собрать юнита</text>
+    <text x="238" y="64" font-size="14" letter-spacing="1.7" fill="#70ddff">3D-АНГАР</text>
+  </g>
+</svg>

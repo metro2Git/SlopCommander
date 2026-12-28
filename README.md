@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download.svg" width="46%" alt="Скачать SlopCommander для Windows x64"></a>
-  &nbsp;
-  <a href="https://metro2git.github.io/SlopCommander/?lang=ru"><img src="docs/play.svg" width="46%" alt="Играть в мини-игру «Звёздный блиц» в браузере"></a>
+  <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download.svg" width="32%" alt="Скачать SlopCommander для Windows x64"></a>
+  <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=ru"><img src="docs/hangar.svg" width="32%" alt="Открыть 3D-ангар и собрать свою машину"></a>
+  <a href="https://metro2git.github.io/SlopCommander/?lang=ru"><img src="docs/play.svg" width="32%" alt="Играть в мини-игру «Звёздный блиц» в браузере"></a>
 </p>
 
 <p align="center">
@@ -24,6 +24,16 @@
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/drop.jpg"><img src="docs/drop.gif" width="32%" alt="Спуск с орбиты и высадка Командира на Лире"></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/strike.jpg"><img src="docs/strike.gif" width="32%" alt="Авианалёт на наземную колонну"></picture>
 </p>
+
+## [3D-ангар](https://metro2git.github.io/SlopCommander/hangar/?lang=ru) · соберите свою машину
+
+Гусеничный танк с пушкой или ховер с ракетной установкой? Попробуйте [«Вегу»](https://metro2git.github.io/SlopCommander/hangar/?lang=ru#v1=00012&name=Vega) и [«Скат»](https://metro2git.github.io/SlopCommander/hangar/?lang=ru#v1=11213&name=Скат), поменяйте детали и сравните характеристики. Вращайте модель мышью или пальцем. Для приближения используйте колесо или два пальца.
+
+<p align="center">
+  <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=ru"><img src="docs/workshop.jpg" width="100%" alt="Открыть 3D-конструктор SlopCommander в браузере"></a>
+</p>
+
+В демо доступны два корпуса, две ходовые, три орудия, оптика и пять положений башни. Дайте машине имя, поделитесь ссылкой или **скачайте чертёж для игры**. Полная коллекция деталей доступна в Конструкторе Windows-версии.
 
 ## От чертежа до захвата системы
 
@@ -42,7 +52,7 @@
 
 Три сектора против Синдиката. Нажмите на голубую планету, затем на соседнюю по линии. Отправьте больше кораблей, чем у защитников. Бой начинается с первого приказа. Можно играть мышью или касаниями и улучшать своё время на этом устройстве.
 
-**Без интернета.** [Скачайте мини-игру и галерею](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (около 4 МБ), распакуйте архив и откройте `docs/index.html` в браузере.
+**Без интернета.** [Скачайте ангар, мини-игру и галерею](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (около 4 МБ), распакуйте архив и откройте `docs/hangar/index.html` для сборки техники или `docs/index.html` для «Звёздного блица».
 
 ## Запуск
 
@@ -53,7 +63,7 @@
 <details>
 <summary>Обновление, сохранения и проверка загрузки</summary>
 
-Запустите `Update.cmd` из папки с игрой или скачайте свежий ZIP. Настройки, чертежи и сохранения находятся в `%APPDATA%\ConstructedRTS`. Для сверки загруженного архива используйте `SHA256SUMS.txt` из того же выпуска.
+Запустите `Update.cmd` из папки с игрой или скачайте свежий ZIP. Настройки и сохранения находятся в `%APPDATA%\ConstructedRTS`. Общая библиотека чертежей находится в `%USERPROFILE%\Saved Games\ConstructedRTS\blueprints`. При закрытой игре скопируйте туда скачанный JSON без переименования. Для сверки архива игры используйте `SHA256SUMS.txt` из того же выпуска.
 
 </details>
 
@@ -61,11 +71,15 @@
 
 **SlopCommander** is a single-player real-time strategy game. Design your own units, fight on spherical worlds and lead your fleet across the Orion Frontier.
 
-[Download for Windows x64](https://github.com/metro2Git/SlopCommander/releases/latest) · [Play Star Blitz in your browser](https://metro2git.github.io/SlopCommander/?lang=en) · [Release notes](RELEASE.md)
+[Download for Windows x64](https://github.com/metro2Git/SlopCommander/releases/latest) · [Open the 3D Hangar](https://metro2git.github.io/SlopCommander/hangar/?lang=en) · [Play Star Blitz](https://metro2git.github.io/SlopCommander/?lang=en) · [Release notes](RELEASE.md)
 
 Extract the entire Windows ZIP and run `Launch.cmd`. Start with **New Game → Awakening** or open the **Constructor** to try every part. Run `Update.cmd` to update. Change the language in **Settings**.
 
-In **Star Blitz**, select a blue planet and then a connected world. Outnumber its defenders to take it. Defeat the Syndicate across three sectors. The timer starts with your first order. To play offline, [download the mini-game and gallery](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip), extract the ZIP and open `docs/index.html`.
+The **3D Hangar** lets you build a vehicle using a selection of parts from the game. Share a link or download the blueprint and follow the instructions to use it in the Windows game.
+
+In **Star Blitz**, select a blue planet and then a connected world. Outnumber its defenders to take it. Defeat the Syndicate across three sectors. The timer starts with your first order.
+
+For offline use, [download and extract the browser editions](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip). Open `docs/hangar/index.html` for the hangar or `docs/index.html` for Star Blitz.
 
 ---
 

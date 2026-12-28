@@ -1,4 +1,4 @@
-name: Проверка мини-игры
+name: Проверка 3D-ангара и мини-игры
 on:
   push:
     branches: [main]
@@ -25,12 +25,15 @@ jobs:
 
           site = "https://metro2git.github.io/SlopCommander/"
           assets = ["index.html", "style.css", "sector.js", "game.js", "logo.svg",
-                    "icon.svg", "stars.webp", "planets.webp"]
+                    "icon.svg", "stars.webp", "planets.webp", "hangar/index.html",
+                    "hangar/hangar.css", "hangar/models.js", "hangar/assembly.js",
+                    "hangar/viewer.js", "hangar/hangar.js"]
           deadline = monotonic() + 225
           while True:
               try:
+                  query = "?check=" + str(int(monotonic()))
                   for name in assets:
-                      url = site if name == "index.html" else site + name
+                      url = site + name.removesuffix("index.html") + query
                       with urlopen(url, timeout=10) as response:
                           if response.read() != Path("docs", name).read_bytes():
                               raise OSError("Другая версия " + url)

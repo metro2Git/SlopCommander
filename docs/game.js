@@ -74,6 +74,8 @@ function localize() {
   t = copy[lang];
   document.documentElement.lang = lang;
   document.title = t.title+" · SlopCommander";
+  $(".hangar").textContent = lang === "ru" ? "3D-ангар" : "3D Hangar";
+  $(".hangar").href = "hangar/index.html?lang="+lang;
   document.querySelectorAll("[data-i]").forEach(el => el.textContent = t[el.dataset.i]);
   for (const key of ["restart","pause","help","sound","map","windows"]) {
     const el = key === "windows" ? $("nav a") : $("#"+key);
