@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="86" viewBox="0 0 400 86">
+  <title>Download the game for Windows x64</title>
+  <path d="M1 1H399V71L385 85H1Z" fill="#ffcc80" stroke="#ffdb9d" stroke-width="2"/>
+  <path d="M82 18V68" stroke="#c5904c"/>
+  <path d="M42 24v27m-11-11 11 11 11-11M25 55v7h34v-7" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" stroke="#102039"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="238" y="40" font-size="26" fill="#102039">Download game</text>
+    <text x="238" y="64" font-size="14" letter-spacing="1.7" fill="#503717">WINDOWS x64   /   ZIP</text>
+  </g>
+</svg>
