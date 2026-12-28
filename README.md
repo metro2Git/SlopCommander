@@ -42,6 +42,8 @@
 
 Три сектора против Синдиката. Нажмите на голубую планету, затем на соседнюю по линии. Отправьте больше кораблей, чем у защитников. Бой начинается с первого приказа. Можно играть мышью или касаниями и улучшать своё время на этом устройстве.
 
+**Без интернета.** [Скачайте мини-игру и галерею](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (около 4 МБ), распакуйте архив и откройте `docs/index.html` в браузере.
+
 ## Запуск
 
 1. На [странице последнего выпуска](https://github.com/metro2Git/SlopCommander/releases/latest) скачайте архив **SlopCommander-…-Windows-x64.zip** из раздела **Assets**.
@@ -63,7 +65,7 @@
 
 Extract the entire Windows ZIP and run `Launch.cmd`. Start with **New Game → Awakening** or open the **Constructor** to try every part. Run `Update.cmd` to update. Change the language in **Settings**.
 
-In **Star Blitz**, select a blue planet and then a connected world. Outnumber its defenders to take it. Defeat the Syndicate across three sectors. The timer starts with your first order.
+In **Star Blitz**, select a blue planet and then a connected world. Outnumber its defenders to take it. Defeat the Syndicate across three sectors. The timer starts with your first order. To play offline, [download the mini-game and gallery](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip), extract the ZIP and open `docs/index.html`.
 
 ---
 

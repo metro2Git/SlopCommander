@@ -1,0 +1,43 @@
+name: Проверка мини-игры
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Сравнить файлы на GitHub Pages с опубликованной версией
+        shell: python
+        run: |
+          from pathlib import Path
+          from time import monotonic, sleep
+          from urllib.request import urlopen
+
+          site = "https://metro2git.github.io/SlopCommander/"
+          assets = ["index.html", "style.css", "sector.js", "game.js", "logo.svg",
+                    "icon.svg", "stars.webp", "planets.webp"]
+          deadline = monotonic() + 225
+          while True:
+              try:
+                  for name in assets:
+                      url = site if name == "index.html" else site + name
+                      with urlopen(url, timeout=10) as response:
+                          if response.read() != Path("docs", name).read_bytes():
+                              raise OSError("Другая версия " + url)
+                          print(response.status, url)
+                  break
+              except OSError as error:
+                  if monotonic() >= deadline:
+                      raise
+                  print("Ждём публикацию GitHub Pages.", error, flush=True)
+                  sleep(12)
