@@ -1,26 +1,18 @@
-# SlopCommander 0.4.1
+# SlopCommander 0.4.2
 
-## Обновление 0.4.1 — ПВО турелей
+## Обновление 0.4.2 — Конструктор по исследованиям
 
-Стационарные турели теперь стреляют по летящей авиации с точным упреждением и естественным зенитным разбросом вместо систематических промахов позади самолёта.
+В кампании (на карте галактики, в тактических боях и в обучении) Конструктор теперь показывает только открытые вами технологии: классы заводов, корпуса, модули, подвиды оружия, боевые компьютеры и опцию «Амфибия».
 
-## Иконки Древа технологий и плавность
+## Ангар чертежей и свободный Конструктор
 
-Исправлены белые квадраты вместо 3D-иконок в Древе технологий, ускорено переключение классов в Конструкторе за счёт порционного запекания миниатюр и устранён сбой при переходе с космоса на турели.
+В «Ангаре чертежей» готовые к производству проекты отображаются сверху, а чертежи с ещё не открытыми деталями отмечены значком 🔒 со списком недостающих исследований. Конструктор из Главного меню по-прежнему открывает все детали без ограничений.
 
-## Автообновление и оповещения
+## Update 0.4.2 — Research-Filtered Constructor
 
-В сборку добавлен Update.cmd с проверкой SHA-256, а в Главном меню теперь появляется уведомление при выходе новой версии. Сохранения и чертежи в %APPDATA%\ConstructedRTS сохраняются.
+During a campaign (on the galaxy map, in tactical battles, and in the tutorial), the Constructor now shows only the factory classes, hulls, modules, weapon subtypes, battle computers, and Amphibious option you have researched.
 
-## Update 0.4.1 — Anti-Air Turret Lead
+## Blueprint Hangar & Sandbox Constructor
 
-Defense turrets now lead moving aircraft with accurate 3D intercept calculations and realistic anti-air spread instead of consistently missing behind targets.
-
-## Tech Tree Icons & Smoother Constructor
-
-Fixed white squares replacing 3D icons in the Tech Tree, smoothed Constructor tab switching with incremental thumbnail baking, and fixed a script error when switching from space hulls to turrets.
-
-## Auto-Updater & In-Game Notice
-
-Added Update.cmd with SHA-256 verification and an automatic update notice in the Main Menu whenever a new release is out. Your saves and blueprints in %APPDATA%\ConstructedRTS are preserved.
+In the Blueprint Hangar, designs ready for production appear first while blueprints using locked tech are marked with 🔒 and list missing research. Opening the Constructor from the Main Menu still gives unrestricted access to all parts.
 
