@@ -24,7 +24,8 @@ jobs:
           from urllib.request import urlopen
 
           site = "https://metro2git.github.io/SlopCommander/"
-          assets = ["index.html", "style.css", "sector.js", "game.js", "logo.svg",
+          assets = ["banner.webp", "build-fight.gif", "combined-arms.gif", "rail-pod.gif", "planet-battle.jpg",
+                    "index.html", "style.css", "sector.js", "game.js", "logo.svg",
                     "icon.svg", "stars.webp", "planets.webp", "hangar/index.html",
                     "hangar/hangar.css", "hangar/models.js", "hangar/assembly.js",
                     "hangar/viewer.js", "hangar/hangar.js", "hangar/arena.css",

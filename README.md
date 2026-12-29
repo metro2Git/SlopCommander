@@ -1,7 +1,7 @@
 <a name="russian"></a>
 
 <p align="center">
-  <img src="docs/banner.webp" width="100%" alt="SlopCommander — галактическая стратегия в реальном времени">
+  <img src="docs/banner.webp" width="100%" alt="SlopCommander — наземные и орбитальные сражения в реальном времени">
 </p>
 
 <p align="center">
@@ -9,9 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download.svg" width="32%" alt="Скачать SlopCommander для Windows x64"></a>
-  <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=ru"><img src="docs/hangar.svg" width="32%" alt="Открыть 3D-ангар и собрать свою машину"></a>
-  <a href="https://metro2git.github.io/SlopCommander/?lang=ru&amp;mode=trial"><img src="docs/play.svg" width="32%" alt="Испытать свой отряд на полигоне 10 на 10"></a>
+  <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download.svg" width="36%" alt="Скачать SlopCommander для Windows x64"></a>
 </p>
 
 <p align="center">
@@ -21,40 +19,56 @@
   <a href="https://github.com/metro2Git/SlopCommander/issues">Отзывы и ошибки</a>
 </p>
 
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/dock.jpg"><img src="docs/dock.gif" width="32%" alt="Крейсер на орбитальной верфи"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/drop.jpg"><img src="docs/drop.gif" width="32%" alt="Спуск с орбиты и высадка Командира на Лире"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/strike.jpg"><img src="docs/strike.gif" width="32%" alt="Авианалёт на наземную колонну"></picture>
-</p>
+**SlopCommander** — одиночная стратегия в реальном времени для Windows. Вы решаете, какую технику строят ваши заводы и как она сражается на поверхности планет и в космосе.
 
-## [3D-ангар](https://metro2git.github.io/SlopCommander/hangar/?lang=ru) · соберите свою машину
+## Соберите свою армию
 
-Гусеничный танк с пушкой или ховер с ракетной установкой? Попробуйте [«Вегу»](https://metro2git.github.io/SlopCommander/hangar/?lang=ru#v1=00012&name=Vega) и [«Скат»](https://metro2git.github.io/SlopCommander/hangar/?lang=ru#v1=11213&name=Скат), поменяйте детали и сравните характеристики. Вращайте модель мышью или пальцем. Для приближения используйте колесо или два пальца.
+Установите на шагающего робота пулемёт. Добавьте второй на другой борт и посмотрите, кто выиграет дуэль. Сохраните удачный чертёж, чтобы выпускать таких роботов целыми отрядами. Библиотека чертежей общая для всех кампаний.
 
 <p align="center">
-  <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=ru"><img src="docs/workshop.jpg" width="100%" alt="Открыть 3D-конструктор SlopCommander в браузере"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/build-fight.jpg">
+    <img src="docs/build-fight.gif" width="640" alt="В Конструкторе робот получает два пулемёта и побеждает в бою у озера">
+  </picture>
 </p>
 
-В демо доступны два корпуса, две ходовые, три орудия, оптика и пять положений башни. Дайте машине имя, поделитесь ссылкой или **скачайте чертёж для игры**. Полная коллекция деталей доступна в Конструкторе Windows-версии.
+## На земле, на море, в воздухе и на орбите
 
-## От чертежа до захвата системы
-
-**SlopCommander** — одиночная стратегия в реальном времени, где вы проектируете технику для своих заводов. Враг укрепил побережье? Соберите корабль с дальнобойными орудиями или отправьте в обход отряд амфибий.
+Пока танки штурмуют берег, штурмовики заходят на колонну противника. Над ними обмениваются залпами два крейсера. Подведите фрегаты к побережью, чтобы поддержать наступление с моря.
 
 <p align="center">
-  <a href="docs/design.jpg"><img src="docs/design.jpg" width="49%" alt="Конструктор тяжёлого крейсера Vega"></a>
-  <a href="docs/galaxy.jpg"><img src="docs/galaxy.jpg" width="49%" alt="Звёздные маршруты кампании «Рубеж Ориона»"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/combined-arms.jpg">
+    <img src="docs/combined-arms.gif" width="640" alt="Дуэль крейсеров над полем боя, атака авиации и пара фрегатов в море">
+  </picture>
 </p>
 
-- **Конструктор.** Выберите корпус, расставьте модули и проверьте, куда достают орудия. Чертежи сохраняются между кампаниями.
-- **Высадка.** Разведайте позиции противника на поверхности, наладьте добычу металла и прикройте строителей с воздуха.
-- **Рубеж Ориона.** Исследуйте технологии и перебрасывайте флот между системами. В космосе корабли противника видны сразу, так что перехват можно спланировать ещё до высадки.
+[Рассмотреть бой двух крейсеров над озером в полном размере](docs/planet-battle.jpg)
 
-### [Полигон 10 на 10](https://metro2git.github.io/SlopCommander/?lang=ru&mode=trial) · испытайте свой чертёж
+## Сражайтесь за целую систему
 
-В ангаре нажмите **В бой 10 на 10**. Выберите эталонный отряд и начните автобой. Сможете победить «Бастион» без оптики? Сравните урон и потери, вернитесь в ангар, замените одну деталь и повторите испытание. Полигон использует характеристики игры и упрощённые правила боя. Браузер запоминает самую дешёвую победу над каждым из трёх отрядов.
+Пока идёт бой на одной планете, откройте второй фронт на другой. Отправьте подкрепление межпланетным рельсотроном. Десантная капсула пройдёт сквозь атмосферу и доставит бойца на поверхность.
 
-**Без интернета.** [Скачайте ангар, полигон и галерею](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (около 6 МБ), распакуйте архив и откройте `docs/index.html`. Предыдущая мини-игра [«Звёздный блиц»](https://metro2git.github.io/SlopCommander/blitz.html?lang=ru) доступна в `docs/blitz.html`.
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/rail-pod.jpg">
+    <img src="docs/rail-pod.gif" width="640" alt="Десантная капсула рельсотрона входит в атмосферу в облаке плазмы">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="docs/design.jpg"><img src="docs/design.jpg" width="49%" alt="Конструктор тяжёлого крейсера"></a>
+  <a href="docs/galaxy.jpg"><img src="docs/galaxy.jpg" width="49%" alt="Маршруты кампании «Рубеж Ориона»"></a>
+</p>
+
+**Попробовать в браузере.** [Соберите танк в 3D-ангаре](https://metro2git.github.io/SlopCommander/hangar/?lang=ru) и [испытайте отряд 10 на 10](https://metro2git.github.io/SlopCommander/?lang=ru&mode=trial). В демо доступны несколько деталей и упрощённый автобой. Чертёж можно перенести в полную игру.
+
+<details>
+<summary>Демо без интернета и «Звёздный блиц»</summary>
+
+[Скачайте архив](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip), распакуйте его и откройте `docs/index.html`. Отдельная мини-игра [«Звёздный блиц»](https://metro2git.github.io/SlopCommander/blitz.html?lang=ru) доступна в `docs/blitz.html`.
+
+</details>
 
 ## Запуск
 
@@ -74,17 +88,15 @@
 ## English
 
 <p align="center">
-  <img src="docs/banner.webp" width="100%" alt="SlopCommander — Galactic Real-Time Strategy">
+  <img src="docs/banner.webp" width="100%" alt="SlopCommander — ground and orbital RTS">
 </p>
 
 <p align="center">
-  <strong>Design your own army and lead it from planetfall to the next star system.</strong>
+  <strong>Design your army and lead it from planetfall to the next star system.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download-en.svg" width="32%" alt="Download SlopCommander for Windows x64"></a>
-  <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=en"><img src="docs/hangar-en.svg" width="32%" alt="Build a unit in the 3D Hangar"></a>
-  <a href="https://metro2git.github.io/SlopCommander/?lang=en&amp;mode=trial"><img src="docs/play-en.svg" width="32%" alt="Test your squad in a 10 vs 10 battle"></a>
+  <a href="https://github.com/metro2Git/SlopCommander/releases/latest"><img src="docs/download-en.svg" width="36%" alt="Download SlopCommander for Windows x64"></a>
 </p>
 
 <p align="center">
@@ -94,40 +106,56 @@
   <a href="https://github.com/metro2Git/SlopCommander/issues">Feedback and bug reports</a>
 </p>
 
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/dock.jpg"><img src="docs/dock.gif" width="32%" alt="A cruiser at an orbital shipyard"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/drop-en.jpg"><img src="docs/drop-en.gif" width="32%" alt="The Commander drops from orbit and lands on Lyra"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/strike.jpg"><img src="docs/strike.gif" width="32%" alt="An air strike hits a column of ground units"></picture>
-</p>
+**SlopCommander** is a single-player real-time strategy game for Windows. You design the machines your factories build, then command them on the surface of a planet and in space.
 
-## [3D Hangar](https://metro2git.github.io/SlopCommander/hangar/?lang=en) · Build your first unit
+## Build your army
 
-Start with [Vega](https://metro2git.github.io/SlopCommander/hangar/?lang=en#v1=00012&name=Vega), a tracked tank with a cannon, or [Stingray](https://metro2git.github.io/SlopCommander/hangar/?lang=en#v1=11213&name=Stingray), a hovercraft armed with rockets. Swap weapons and watch how range and damage change. Drag to rotate the model. Scroll or pinch to zoom.
+Mount a machine gun on a walker. Fit a second gun on the other side and see how it fares in a duel. Save the blueprint and send whole squads into battle. Your designs carry over between campaigns.
 
 <p align="center">
-  <a href="https://metro2git.github.io/SlopCommander/hangar/?lang=en"><img src="docs/workshop-en.jpg" width="100%" alt="Open the 3D Hangar to customize Vega and compare its stats"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/build-fight.jpg">
+    <img src="docs/build-fight.gif" width="640" alt="A walker gets two machine guns in the Constructor and wins a lakeside duel">
+  </picture>
 </p>
 
-The demo includes two hulls, two drive systems, three weapons, optional optics and five turret positions. Name your design, share a link or **download the blueprint to use in the Windows game**. Open the Constructor in the game to try the full range of parts.
+## On land, at sea, in the air and in orbit
 
-## From blueprint to battlefield
-
-**SlopCommander** is a single-player real-time strategy game where your factories build the units you design. Facing a fortified coastline? Fit a warship with long-range guns to shell the defenses, or send amphibious units around the flank.
+Tanks push for the shore. Gunships dive on the enemy column while two cruisers trade fire overhead. Bring your frigates into range to support the attack from the sea.
 
 <p align="center">
-  <a href="docs/design-en.jpg"><img src="docs/design-en.jpg" width="49%" alt="Fitting turrets to the heavy cruiser Vega in the Constructor"></a>
-  <a href="docs/galaxy-en.jpg"><img src="docs/galaxy-en.jpg" width="49%" alt="Star systems and routes across the Orion Frontier"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/combined-arms.jpg">
+    <img src="docs/combined-arms.gif" width="640" alt="Cruisers trade fire above tanks and aircraft, followed by two frigates at sea">
+  </picture>
 </p>
 
-- **Constructor.** Pick a hull, place your modules and check your guns’ firing arcs. Your blueprints carry over between campaigns.
-- **Planetfall.** Scout enemy positions on a spherical world, set up metal extraction and give your builders air cover.
-- **Orion Frontier.** Research new technology and move your fleet between star systems. Enemy ships are visible as soon as you enter a system, so you can plan an intercept before landing.
+[See the cruiser duel above the lake at full resolution](docs/planet-battle.jpg)
 
-### [Proving grounds](https://metro2git.github.io/SlopCommander/?lang=en&mode=trial) · Test your design in a 10 vs 10 battle
+## One battle across multiple planets
 
-Choose **Battle 10 vs 10** in the hangar. Pick a benchmark squad and start the auto-battle. Can you beat Bastion without optics? Compare damage and losses, swap a part and try again. The simulation uses in-game stats with simplified combat rules. Your browser keeps track of the lowest metal cost for a win against each of the three squads.
+Open a second front while the fight on the first planet is still raging. Fire reinforcements across the system with a railgun. A drop pod carries your unit through the atmosphere to the surface.
 
-**Play offline.** [Download the hangar, proving grounds and gallery](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip) (about 6 MB). Extract the ZIP and open `docs/index.html`. Our earlier mini-game [Star Blitz](https://metro2git.github.io/SlopCommander/blitz.html?lang=en) is still available in `docs/blitz.html`.
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/rail-pod.jpg">
+    <img src="docs/rail-pod.gif" width="640" alt="Plasma streams around a railgun drop pod during atmospheric entry">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="docs/design-en.jpg"><img src="docs/design-en.jpg" width="49%" alt="Designing a heavy cruiser"></a>
+  <a href="docs/galaxy-en.jpg"><img src="docs/galaxy-en.jpg" width="49%" alt="Star routes in the Orion Frontier campaign"></a>
+</p>
+
+**Try the browser demo.** [Build a tank in the 3D Hangar](https://metro2git.github.io/SlopCommander/hangar/?lang=en) and [test it in a 10 vs 10 skirmish](https://metro2git.github.io/SlopCommander/?lang=en&mode=trial). The demo uses a few parts and simplified combat. You can bring your blueprint into the full game.
+
+<details>
+<summary>Offline demo and Star Blitz</summary>
+
+[Download the archive](https://github.com/metro2Git/SlopCommander/archive/refs/heads/main.zip), extract it and open `docs/index.html`. The separate [Star Blitz mini-game](https://metro2git.github.io/SlopCommander/blitz.html?lang=en) is in `docs/blitz.html`.
+
+</details>
 
 ## Getting started
 
