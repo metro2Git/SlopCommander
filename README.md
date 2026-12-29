@@ -14,6 +14,7 @@
 
 <p align="center">
   <strong><a href="#english">English</a></strong> &nbsp; · &nbsp;
+  <a href="https://metro2-itch.itch.io/slopcommander">itch.io</a> &nbsp; · &nbsp;
   <a href="RELEASE.md">Что нового</a> &nbsp; · &nbsp;
   <a href="#запуск">Как запустить</a> &nbsp; · &nbsp;
   <a href="https://github.com/metro2Git/SlopCommander/issues">Отзывы и ошибки</a>
@@ -101,6 +102,7 @@
 
 <p align="center">
   <strong><a href="#russian">Русский</a></strong> &nbsp; · &nbsp;
+  <a href="https://metro2-itch.itch.io/slopcommander">itch.io</a> &nbsp; · &nbsp;
   <a href="RELEASE.md">Release notes</a> &nbsp; · &nbsp;
   <a href="#getting-started">Getting started</a> &nbsp; · &nbsp;
   <a href="https://github.com/metro2Git/SlopCommander/issues">Feedback and bug reports</a>
